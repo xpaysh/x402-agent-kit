@@ -2,7 +2,7 @@ import chalk from 'chalk';
 
 // Main entry point for examples
 function showUsage() {
-  console.log(chalk.blue('🤖 x402-agent-kit Examples'));
+  console.log(chalk.blue('🤖 xPay Agent Kit Examples'));
   console.log(chalk.gray('Choose an example to run:\n'));
   
   console.log(chalk.cyan('Available examples:'));
@@ -12,7 +12,7 @@ function showUsage() {
   
   console.log(chalk.yellow('\n💡 Quick start:'));
   console.log(chalk.gray('  1. Copy .env.example to .env and add your keys'));
-  console.log(chalk.gray('  2. Start the mock API: npm run dev --workspace=@x402-agent-kit/mock-api'));
+  console.log(chalk.gray('  2. Start the mock API: npm run dev --workspace=@xpaysh/agent-kit-mock-api'));
   console.log(chalk.gray('  3. Run any example above'));
   
   console.log(chalk.blue('\n📚 Example descriptions:'));

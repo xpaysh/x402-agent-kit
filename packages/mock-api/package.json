@@ -1,7 +1,7 @@
 {
-  "name": "@x402-agent-kit/mock-api",
+  "name": "@xpaysh/agent-kit-mock-api",
   "version": "0.1.0",
-  "description": "Mock x402-protected API server for testing agents",
+  "description": "Mock payment-protected API server for testing agents (supports x402, AP2, etc.)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": ["dist/**/*"],
@@ -37,7 +37,7 @@
     "ts-node": "^10.9.2",
     "typescript": "^5.6.3"
   },
-  "keywords": ["x402", "mock", "api", "testing", "agents"],
+  "keywords": ["mock", "api", "testing", "agents", "payments", "x402", "ap2"],
   "author": "{xpay✦} <hello@xpay.sh>",
   "license": "MIT"
 }

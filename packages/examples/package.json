@@ -1,7 +1,7 @@
 {
-  "name": "@x402-agent-kit/examples",
+  "name": "@xpaysh/agent-kit-examples",
   "version": "0.1.0",
-  "description": "Working agent examples using x402 payments",
+  "description": "Working agent examples using payment protocols (x402, AP2, etc.)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": ["dist/**/*"],
@@ -18,8 +18,8 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@x402-agent-kit/core": "workspace:*",
-    "@x402-agent-kit/langchain": "workspace:*",
+    "@xpaysh/agent-kit-core": "workspace:*",
+    "@xpaysh/agent-kit-langchain": "workspace:*",
     "@langchain/openai": "^0.3.12",
     "langchain": "^0.3.10",
     "dotenv": "^16.4.5",
@@ -37,7 +37,7 @@
     "ts-node": "^10.9.2",
     "typescript": "^5.6.3"
   },
-  "keywords": ["x402", "agents", "examples", "langchain", "ai"],
+  "keywords": ["agents", "examples", "payments", "x402", "ap2", "langchain", "ai"],
   "author": "{xpay✦} <hello@xpay.sh>",
   "license": "MIT"
 }

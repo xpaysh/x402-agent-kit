@@ -1,7 +1,7 @@
 {
-  "name": "@x402-agent-kit/core",
+  "name": "@xpaysh/agent-kit-core",
   "version": "0.1.0",
-  "description": "Core x402 agent utilities and types",
+  "description": "Core payment protocol utilities and types for AI agents",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": ["dist/**/*"],
@@ -28,7 +28,7 @@
     "ts-jest": "^29.2.5",
     "typescript": "^5.6.3"
   },
-  "keywords": ["x402", "payments", "agents", "typescript"],
+  "keywords": ["agents", "payments", "x402", "ap2", "protocols", "typescript"],
   "author": "{xpay✦} <hello@xpay.sh>",
   "license": "MIT"
 }

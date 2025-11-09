@@ -1,7 +1,7 @@
 {
-  "name": "@x402-agent-kit/langchain",
+  "name": "@xpaysh/agent-kit-langchain",
   "version": "0.1.0",
-  "description": "LangChain x402 payment tools for autonomous agents",
+  "description": "LangChain payment protocol tools for autonomous agents (x402, AP2, etc.)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": ["dist/**/*"],
@@ -14,7 +14,7 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@x402-agent-kit/core": "workspace:*",
+    "@xpaysh/agent-kit-core": "workspace:*",
     "@langchain/core": "^0.3.25",
     "langchain": "^0.3.10",
     "zod": "^3.23.8"
@@ -29,7 +29,7 @@
     "ts-jest": "^29.2.5",
     "typescript": "^5.6.3"
   },
-  "keywords": ["x402", "langchain", "agents", "payments", "ai"],
+  "keywords": ["langchain", "agents", "payments", "x402", "ap2", "ai", "protocols"],
   "author": "{xpay✦} <hello@xpay.sh>",
   "license": "MIT"
 }

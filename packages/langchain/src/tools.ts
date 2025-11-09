@@ -1,6 +1,6 @@
 import { Tool } from '@langchain/core/tools';
 import { z } from 'zod';
-import { X402AgentClient, AgentPaymentConfig } from '@x402-agent-kit/core';
+import { X402AgentClient, AgentPaymentConfig } from '@xpaysh/agent-kit-core';
 
 export interface X402ToolConfig extends AgentPaymentConfig {
   toolName: string;

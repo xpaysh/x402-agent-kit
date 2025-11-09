@@ -1,21 +1,21 @@
-# 🤖 x402-agent-kit
+# 🤖 xPay Agent Kit
 
-> **Build x402-paying agents in 5 minutes**
+> **Build payment-enabled agents in 5 minutes**
 
-Complete TypeScript monorepo with working agent examples that can autonomously pay for API access using the x402 protocol.
+Complete TypeScript monorepo with working agent examples that can autonomously pay for API access using payment protocols like x402, AP2, and more.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6+-blue.svg)](https://www.typescriptlang.org/)
-[![x402](https://img.shields.io/badge/x402-compatible-green.svg)](https://x402.org)
+[![Payment Protocols](https://img.shields.io/badge/protocols-x402%20%7C%20AP2-green.svg)](https://xpay.sh)
 
 ## ✨ Quick Start
 
-Get a working x402-paying agent in under 5 minutes:
+Get a working payment-enabled agent in under 5 minutes:
 
 ```bash
 # 1. Clone and install
-git clone https://github.com/xpaysh/x402-agent-kit.git
-cd x402-agent-kit
+git clone https://github.com/xpaysh/agent-kit.git
+cd agent-kit
 pnpm install
 
 # 2. Set up environment
@@ -37,10 +37,10 @@ This monorepo provides everything you need to build x402-paying agents:
 
 ### 📦 Core Packages
 
-- **`@x402-agent-kit/core`** - Core x402 payment client with spending controls
-- **`@x402-agent-kit/langchain`** - LangChain tools for autonomous payments
-- **`@x402-agent-kit/mock-api`** - Mock x402-protected API server for testing
-- **`@x402-agent-kit/examples`** - Working agent implementations
+- **`@xpaysh/agent-kit-core`** - Core payment protocol client with spending controls
+- **`@xpaysh/agent-kit-langchain`** - LangChain tools for autonomous payments
+- **`@xpaysh/agent-kit-mock-api`** - Mock payment-protected API server for testing
+- **`@xpaysh/agent-kit-examples`** - Working agent implementations
 
 ### 🎯 Demo Application
 
@@ -72,7 +72,7 @@ This monorepo provides everything you need to build x402-paying agents:
 
 - Node.js 18+ and pnpm 8+
 - Docker and Docker Compose
-- Ethereum wallet with testnet USDC (Base Sepolia)
+- Ethereum wallet with testnet funds (Base Sepolia for x402, testnet for AP2)
 - OpenAI API key
 
 ### Environment Configuration
@@ -184,7 +184,7 @@ npm run lint
 ## 🏗️ Architecture
 
 ```
-x402-agent-kit/
+agent-kit/
 ├── packages/
 │   ├── core/           # Payment client & utilities
 │   ├── langchain/      # LangChain integration
@@ -215,7 +215,7 @@ sequenceDiagram
 ### Add to Existing LangChain Agent
 
 ```typescript
-import { X402Agent, WeatherTool, CryptoPriceTool } from '@x402-agent-kit/langchain';
+import { X402Agent, WeatherTool, CryptoPriceTool } from '@xpaysh/agent-kit-langchain';
 
 const agent = new X402Agent({
   openaiApiKey: process.env.OPENAI_API_KEY!,
@@ -235,7 +235,7 @@ const result = await agent.invoke(
 ### Custom Payment Tool
 
 ```typescript
-import { X402Tool } from '@x402-agent-kit/langchain';
+import { X402Tool } from '@xpaysh/agent-kit-langchain';
 
 const customTool = new X402Tool({
   toolName: 'premium_data',
@@ -246,13 +246,61 @@ const customTool = new X402Tool({
 });
 ```
 
+### 🚀 Production with Smart Proxy (Recommended)
+
+For production deployments, use xPay Smart Proxy to route all your agent's API calls through a managed infrastructure with enterprise-grade spending controls and observability:
+
+```typescript
+import { X402Agent } from '@xpaysh/agent-kit-langchain';
+
+const agent = new X402Agent({
+  openaiApiKey: process.env.OPENAI_API_KEY!,
+  // Point all API calls through Smart Proxy
+  proxyConfig: {
+    proxyUrl: 'https://proxy.xpay.sh/your-customer-id/your-agent-id',
+    apiKey: process.env.XPAY_API_KEY!
+  },
+  spendingLimits: {
+    dailyLimit: 50.0,    // $50/day managed by Smart Proxy
+    perCallLimit: 5.0    // $5/call safety limit
+  }
+});
+
+// All API calls are automatically:
+// ✅ Routed through Smart Proxy
+// ✅ Payment-enabled (x402/AP2)  
+// ✅ Spending-controlled
+// ✅ Logged and monitored
+// ✅ Cached for performance
+
+const result = await agent.invoke(
+  "Get weather for London, crypto prices for BTC/ETH, and latest tech news"
+);
+```
+
+**Benefits:**
+- **Zero Payment Friction**: Smart Proxy handles all payment protocols automatically
+- **Enterprise Spending Controls**: Daily limits, per-call limits, budget management
+- **Real-time Observability**: Transaction logs, spending analytics, cost optimization
+- **Multi-Protocol Support**: x402, AP2, and future protocols without code changes
+- **Performance**: Intelligent caching and request optimization
+
+**Smart Proxy Features:**
+- 🛡️ **Spending Firewall**: Prevent runaway costs with configurable limits
+- 💳 **Payment Automation**: Auto-pay for x402/AP2 APIs transparently  
+- 📊 **Real-time Analytics**: Track spending, usage patterns, and cost optimization
+- ⚡ **Performance**: Sub-500ms latency with global edge deployment
+- 🔒 **Security**: Non-custodial, enterprise-grade security
+
+[Learn more about Smart Proxy →](https://docs.xpay.sh/smart-proxy)
+
 ## 🌐 Ecosystem Integration
 
 Part of the {xpay✦} opensource ecosystem:
 
-- **[awesome-x402](https://github.com/xpaysh/awesome-x402)** - Curated x402 resources
+- **[awesome-x402](https://github.com/xpaysh/awesome-x402)** - Curated payment protocol resources
 - **[x402-local](https://github.com/xpaysh/x402-local)** - Local development environment  
-- **[x402-sdk](https://github.com/xpaysh/x402-sdk)** - TypeScript-first x402 SDK
+- **[x402-sdk](https://github.com/xpaysh/x402-sdk)** - TypeScript-first payment protocol SDK
 - **[x402-server-kit](https://github.com/xpaysh/x402-server-kit)** - Server middleware
 
 ## 🤝 Contributing
@@ -262,8 +310,8 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guid
 ### Development Setup
 
 ```bash
-git clone https://github.com/xpaysh/x402-agent-kit.git
-cd x402-agent-kit
+git clone https://github.com/xpaysh/agent-kit.git
+cd agent-kit
 pnpm install
 npm run dev
 ```
@@ -282,12 +330,12 @@ MIT License - see [LICENSE](LICENSE) for details.
 ---
 
 <p align="center">
-  <b>🚀 Built by <a href="https://xpay.sh">{xpay✦}</a> - Helping the agentic community get paid and pay safely</b>
+  <b>🚀 Built by <a href="https://xpay.sh">{xpay✦}</a> - Enabling autonomous agents to pay for services across all payment protocols</b>
 </p>
 
 <p align="center">
   <a href="https://github.com/xpaysh/awesome-x402">awesome-x402</a> •
   <a href="https://github.com/xpaysh/x402-local">x402-local</a> •
-  <a href="https://github.com/xpaysh/x402-agent-kit">x402-agent-kit</a> •
+  <a href="https://github.com/xpaysh/agent-kit">agent-kit</a> •
   <a href="https://github.com/xpaysh/x402-sdk">x402-sdk</a>
 </p>

@@ -2,7 +2,7 @@ import { AgentExecutor, createOpenAIFunctionsAgent } from 'langchain/agents';
 import { ChatOpenAI } from '@langchain/openai';
 import { HumanMessage } from '@langchain/core/messages';
 import { ChatPromptTemplate } from '@langchain/core/prompts';
-import { AgentPaymentConfig } from '@x402-agent-kit/core';
+import { AgentPaymentConfig } from '@xpaysh/agent-kit-core';
 import { X402Tool, WeatherTool, CryptoPriceTool, NewsApiTool, DataAnalysisTool } from './tools';
 
 export interface X402AgentConfig extends AgentPaymentConfig {

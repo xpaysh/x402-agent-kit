@@ -1,6 +1,6 @@
 import dotenv from 'dotenv';
 import chalk from 'chalk';
-import { X402Agent } from '@x402-agent-kit/langchain';
+import { X402Agent } from '@xpaysh/agent-kit-langchain';
 
 dotenv.config();
 

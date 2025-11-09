@@ -1,8 +1,8 @@
 {
-  "name": "x402-agent-kit",
+  "name": "agent-kit",
   "version": "0.1.0",
-  "description": "Build x402-paying agents in 5 minutes - Complete TypeScript monorepo with working agent examples",
-  "keywords": ["x402", "agents", "payments", "langchain", "typescript", "ai", "micropayments"],
+  "description": "Build payment-enabled agents in 5 minutes - Complete TypeScript monorepo with working agent examples for x402, AP2 and more",
+  "keywords": ["agents", "payments", "x402", "ap2", "langchain", "typescript", "ai", "micropayments"],
   "author": "{xpay✦} <hello@xpay.sh>",
   "license": "MIT",
   "private": true,

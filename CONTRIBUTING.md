@@ -1,6 +1,6 @@
-# Contributing to x402-agent-kit
+# Contributing to xPay Agent Kit
 
-Thank you for your interest in contributing to x402-agent-kit! This document provides guidelines and information for contributors.
+Thank you for your interest in contributing to xPay Agent Kit! This document provides guidelines and information for contributors.
 
 ## 🚀 Getting Started
 
@@ -15,8 +15,8 @@ Thank you for your interest in contributing to x402-agent-kit! This document pro
 
 1. **Fork and clone the repository**
    ```bash
-   git clone https://github.com/your-username/x402-agent-kit.git
-   cd x402-agent-kit
+   git clone https://github.com/your-username/agent-kit.git
+   cd agent-kit
    ```
 
 2. **Install dependencies**
@@ -124,7 +124,7 @@ export default class Payment {
 npm run test
 
 # Run tests for specific package
-npm run test --workspace=@x402-agent-kit/core
+npm run test --workspace=@xpaysh/agent-kit-core
 
 # Run tests with coverage
 npm run test -- --coverage
@@ -251,7 +251,7 @@ export class CustomTool extends X402Tool {
 
 ## 📄 License
 
-By contributing to x402-agent-kit, you agree that your contributions will be licensed under the MIT License.
+By contributing to xPay Agent Kit, you agree that your contributions will be licensed under the MIT License.
 
 ## 🏆 Recognition
 
@@ -260,4 +260,4 @@ Contributors are recognized in:
 - **Release notes** for significant contributions
 - **Special thanks** in project announcements
 
-Thank you for contributing to x402-agent-kit! 🚀
+Thank you for contributing to xPay Agent Kit! 🚀
