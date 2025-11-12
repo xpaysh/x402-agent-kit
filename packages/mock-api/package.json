@@ -1,5 +1,5 @@
 {
-  "name": "@xpaysh/agent-kit-mock-api",
+  "name": "@xpaysh/agent-kit-testing",
   "version": "0.1.0",
   "description": "Mock payment-protected API server for testing agents (supports x402, AP2, etc.)",
   "main": "dist/index.js",

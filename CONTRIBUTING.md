@@ -1,6 +1,6 @@
-# Contributing to xPay Agent Kit
+# Contributing to {xpay✦} Agent Kit
 
-Thank you for your interest in contributing to xPay Agent Kit! This document provides guidelines and information for contributors.
+Thank you for your interest in contributing to {xpay✦} Agent Kit! This document provides guidelines and information for contributors.
 
 ## 🚀 Getting Started
 
@@ -251,7 +251,7 @@ export class CustomTool extends X402Tool {
 
 ## 📄 License
 
-By contributing to xPay Agent Kit, you agree that your contributions will be licensed under the MIT License.
+By contributing to {xpay✦} Agent Kit, you agree that your contributions will be licensed under the MIT License.
 
 ## 🏆 Recognition
 
@@ -260,4 +260,4 @@ Contributors are recognized in:
 - **Release notes** for significant contributions
 - **Special thanks** in project announcements
 
-Thank you for contributing to xPay Agent Kit! 🚀
+Thank you for contributing to {xpay✦} Agent Kit! 🚀

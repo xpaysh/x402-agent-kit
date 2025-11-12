@@ -1,4 +1,4 @@
-# 🤖 xPay Agent Kit
+# 🤖 {xpay✦} Agent Kit
 
 > **Build payment-enabled agents in 5 minutes**
 
@@ -39,7 +39,7 @@ This monorepo provides everything you need to build x402-paying agents:
 
 - **`@xpaysh/agent-kit-core`** - Core payment protocol client with spending controls
 - **`@xpaysh/agent-kit-langchain`** - LangChain tools for autonomous payments
-- **`@xpaysh/agent-kit-mock-api`** - Mock payment-protected API server for testing
+- **`@xpaysh/agent-kit-testing`** - Mock payment-protected API server for testing
 - **`@xpaysh/agent-kit-examples`** - Working agent implementations
 
 ### 🎯 Demo Application
@@ -248,7 +248,7 @@ const customTool = new X402Tool({
 
 ### 🚀 Production with Smart Proxy (Recommended)
 
-For production deployments, use xPay Smart Proxy to route all your agent's API calls through a managed infrastructure with enterprise-grade spending controls and observability:
+For production deployments, use {xpay✦} Smart Proxy to route all your agent's API calls through a managed infrastructure with enterprise-grade spending controls and observability:
 
 ```typescript
 import { X402Agent } from '@xpaysh/agent-kit-langchain';
@@ -286,7 +286,7 @@ const result = await agent.invoke(
 - **Performance**: Intelligent caching and request optimization
 
 **Smart Proxy Features:**
-- 🛡️ **Spending Firewall**: Prevent runaway costs with configurable limits
+- 🛡️ **Spending Controls**: Prevent runaway costs with configurable limits
 - 💳 **Payment Automation**: Auto-pay for x402/AP2 APIs transparently  
 - 📊 **Real-time Analytics**: Track spending, usage patterns, and cost optimization
 - ⚡ **Performance**: Sub-500ms latency with global edge deployment
