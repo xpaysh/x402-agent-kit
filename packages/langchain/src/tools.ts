@@ -115,3 +115,5 @@ export class DataAnalysisTool extends X402Tool {
     });
   }
 }
+
+export { X402SearchTool } from './tools/x402search';
